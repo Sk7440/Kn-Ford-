@@ -1,0 +1,910 @@
+* {
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  color: black;
+  /* border: 2px solid yellow; */
+}
+html,
+body {
+  width: 100%;
+  height: 100%;
+}
+nav ul li {
+  color: white;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+}
+nav ul {
+  margin-left: 350px;
+  display: inline-block;
+  padding-top: 20px;
+}
+.Keannu {
+  color: white;
+  font-size: 50px;
+  /* border: 10px solid; */
+  margin-left: 140px;
+}
+nav ul li {
+  margin: 20px 30px;
+  display: inline-block;
+}
+nav h4 {
+  display: inline-block;
+  color: ghostwhite;
+  font-size: 20px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: 700;
+  margin-left: 100px;
+}
+.Services {
+  color: white;
+  margin-top: 100px;
+
+  font-size: 20px;
+  text-align: center;
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: 700;
+}
+
+.path {
+  background-image: url("images/bg_1.avif");
+  height: 600px;
+  /* clip-path: polygon(20% 0%, 0% 20%, 30% 50%, 0% 80%, 20% 100%, 50% 70%, 80% 100%, 100% 80%, 70% 50%, 100% 20%, 80% 0%, 48% 0); */
+  /* clip-path: polygon(49% 100%, 0 0, 100% 0); */
+  margin: auto;
+  /* transition: 2s; */
+  padding: 1px;
+  background-size: cover;
+  background-attachment: fixed;
+  background-position: top;
+}
+.bar {
+  padding: 0px 10px;
+  border-radius: 5px;
+  font-size: 15px;
+  background-color: white;
+  /* border: 10px solid; */
+  display: inline-block;
+  margin-left: 150px;
+  margin-top: 100px;
+}
+
+#content {
+  color: black;
+}
+#man {
+  display: inline-block;
+  margin-left: 100px;
+  height: 400px;
+  margin-top: 5%;
+  width: 500px;
+  object-fit: cover;
+}
+/* section h1 {
+  display: inline-block;
+} */
+#content2 {
+  color: black;
+}
+#triangle {
+  clip-path: polygon(100% 0%, 49% 100%, 0 0);
+  background-color: white;
+  height: 10px;
+  width: 10px;
+  margin-left: 185px;
+  color: white;
+}
+#triangle1 {
+  clip-path: polygon(100% 0%, 49% 100%, 0 0);
+  background-color: blue;
+  height: 10px;
+  width: 10px;
+  margin-left: 50px;
+  color: blue;
+}
+.herop {
+  margin-left: 140px;
+  font-family: Arial, Helvetica, sans-serif;
+  color: rgba(255, 255, 255, 0.788);
+  margin-top: 90px;
+}
+.Hire {
+  color: white;
+  padding: 10px 20px;
+  border-radius: 5px;
+  background-color: rgba(19, 116, 226, 0.938);
+  font-size: 20px;
+  border-style: hidden;
+  margin-left: 140px;
+  margin-top: 60px;
+  display: inline-block;
+}
+.Portfolio {
+  color: blue;
+  padding: 10px 20px;
+  border-radius: 5px;
+  /* border-radius: 10px; */
+  background-color: white;
+  font-size: 20px;
+  border-style: hidden;
+  margin-left: 30px;
+  margin-top: 60px;
+  display: inline-block;
+}
+.right {
+  width: 49%;
+  margin-top: 30px;
+}
+.Hire1 {
+  color: white;
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    Oxygen,
+    Ubuntu,
+    Cantarell,
+    "Open Sans",
+    "Helvetica Neue",
+    sans-serif;
+  padding: 7px 10px;
+  border-radius: 10px;
+  background-color: blue;
+  font-size: 15px;
+  border-style: hidden;
+  margin-left: 20px;
+  margin-top: 20px;
+  display: inline-block;
+  /* padding: 10px 10px; */
+  vertical-align: top;
+}
+.Portfolio1 {
+  /* padding: 20px 30px; */
+  color: blue;
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    Oxygen,
+    Ubuntu,
+    Cantarell,
+    "Open Sans",
+    "Helvetica Neue",
+    sans-serif;
+  padding: 10px 10px;
+  border-radius: 10px;
+  background-color: white;
+  font-size: 15px;
+  border-style: hidden;
+  margin-left: 10px;
+  margin-top: 15px;
+  display: inline-block;
+}
+#Story {
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    Oxygen,
+    Ubuntu,
+    Cantarell,
+    "Open Sans",
+    "Helvetica Neue",
+    sans-serif;
+}
+#Story h1 {
+  margin-left: 30px;
+}
+#Story p {
+  color: grey;
+  padding-top: 20px;
+  margin-left: 30px;
+}
+#Story h3 {
+  padding-top: 15px;
+  margin-left: 30px;
+}
+.thestory {
+  /* display: inline-block;  */
+  /* border: 10px solid; */
+  margin-left: 500px;
+  /* text-align: center; */
+  margin-top: 100px;
+  /* font-weight: 1; */
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    Oxygen,
+    Ubuntu,
+    Cantarell,
+    "Open Sans",
+    "Helvetica Neue",
+    sans-serif;
+}
+.belowstory {
+  margin-top: 30px;
+  /* text-align: center; */
+  /* margin-top: 500px; */
+  /* bor */
+  /* margin-left: 290px; */
+  /* font-weight: 1000 */
+  text-align: center;
+  display: block;
+  /* margin: auto; */
+  /* margin-left: 250px; */
+  /* border: 10px solid; */
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    Oxygen,
+    Ubuntu,
+    Cantarell,
+    "Open Sans",
+    "Helvetica Neue",
+    sans-serif;
+}
+.box-p {
+  width: max-content;
+  margin: auto;
+  margin-top: 70px;
+}
+
+.box-2 {
+  margin-left: 20px;
+}
+.box1 {
+  background-color: white;
+  height: 400px;
+  width: 360px;
+  /* margin-left: 90px; */
+  display: inline-block;
+}
+.box1child {
+  background-color: blue;
+  margin-left: 40px;
+  margin-top: 40px;
+  height: 65px;
+  width: 70px;
+}
+#triangle2 {
+  clip-path: polygon(100% 0%, 49% 100%, 0 0);
+  background-color: blue;
+  height: 10px;
+  width: 10px;
+  margin-left: 70px;
+  color: blue;
+}
+.box1 div {
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    Oxygen,
+    Ubuntu,
+    Cantarell,
+    "Open Sans",
+    "Helvetica Neue",
+    sans-serif;
+  font-size: 20px;
+  font-weight: 500;
+  margin-left: 40px;
+  margin-right: 20px;
+}
+.box1button {
+  background-color: white;
+  color: blue;
+  border: hidden;
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    Oxygen,
+    Ubuntu,
+    Cantarell,
+    "Open Sans",
+    "Helvetica Neue",
+    sans-serif;
+  font-size: 20px;
+  margin-left: 40px;
+  margin-top: 10px;
+}
+.box1 h1 {
+  color: blue;
+  margin-bottom: 20px;
+  margin-left: 40px;
+}
+.box2 {
+  background-color: white;
+  height: 400px;
+  width: 360px;
+  margin-left: 40px;
+  display: inline-block;
+}
+.box2child {
+  background-color: blue;
+  margin-left: 40px;
+  margin-top: 40px;
+  height: 65px;
+  width: 70px;
+}
+#triangle3 {
+  clip-path: polygon(100% 0%, 49% 100%, 0 0);
+  background-color: blue;
+  height: 10px;
+  width: 10px;
+  margin-left: 70px;
+  color: blue;
+}
+.box2 div {
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    Oxygen,
+    Ubuntu,
+    Cantarell,
+    "Open Sans",
+    "Helvetica Neue",
+    sans-serif;
+  font-size: 20px;
+  font-weight: 500;
+  margin-left: 40px;
+  margin-right: 20px;
+}
+.box2button {
+  background-color: white;
+  color: blue;
+  border: hidden;
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    Oxygen,
+    Ubuntu,
+    Cantarell,
+    "Open Sans",
+    "Helvetica Neue",
+    sans-serif;
+  font-size: 20px;
+  margin-left: 40px;
+  margin-top: 10px;
+}
+.box2 h1 {
+  color: blue;
+  margin-bottom: 20px;
+  margin-left: 40px;
+}
+.box3 {
+  background-color: white;
+  height: 400px;
+  width: 360px;
+  margin-left: 40px;
+  margin-top: 60px;
+  display: inline-block;
+}
+.box3child {
+  background-color: blue;
+  margin-left: 40px;
+  margin-top: 40px;
+  height: 65px;
+  width: 70px;
+}
+#triangle3 {
+  clip-path: polygon(100% 0%, 49% 100%, 0 0);
+  background-color: blue;
+  height: 10px;
+  width: 10px;
+  margin-left: 70px;
+  color: blue;
+}
+.box3 div {
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    Oxygen,
+    Ubuntu,
+    Cantarell,
+    "Open Sans",
+    "Helvetica Neue",
+    sans-serif;
+  font-size: 20px;
+  font-weight: 500;
+  margin-left: 40px;
+  margin-right: 20px;
+}
+.box3button {
+  background-color: white;
+  color: blue;
+  border: hidden;
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    Oxygen,
+    Ubuntu,
+    Cantarell,
+    "Open Sans",
+    "Helvetica Neue",
+    sans-serif;
+  font-size: 20px;
+  margin-left: 40px;
+  margin-top: 10px;
+}
+.box3 h1 {
+  color: blue;
+  margin-bottom: 20px;
+  margin-left: 40px;
+}
+#belowbox {
+  margin-left: 400px;
+  margin-top: 40px;
+  color: grey;
+  font-size: 20px;
+}
+.belowboxp {
+  text-align: justify;
+  margin-top: 30px;
+  color: grey;
+  font-size: 20px;
+}
+.belowboxbreak {
+  text-align: justify;
+  margin-top: 10px;
+  color: grey;
+  font-size: 20px;
+}
+.patti {
+  margin-top: 100px;
+  width: 100%;
+  height: 250px;
+  background-image: url("./images/bg_3.avif");
+  background-position: center;
+}
+.pen {
+  width: 100%;
+  background-color: rgba(0, 0, 255, 0.541);
+  height: 250px;
+}
+.pen .Customer {
+  font-size: 20px;
+  margin-left: 100px;
+  margin-top: 100px;
+  color: white;
+  display: inline-block;
+}
+.pen .Project {
+  color: white;
+  margin: auto;
+  margin-left: 300px;
+  font-size: 20px;
+  display: inline-block;
+}
+.pen .cup {
+  color: white;
+  margin: auto;
+  margin-left: 350px;
+  font-size: 20px;
+  display: inline-block;
+}
+.patti .pen .logo {
+  color: white;
+  font-size: 40px;
+}
+.box1 .box1child .logo {
+  color: white;
+  font-size: 40px;
+  margin: 12px 15px;
+}
+.box2 .box2child .logo {
+  color: white;
+  font-size: 40px;
+  margin: 12px 15px;
+}
+.box3 .box3child .logo {
+  color: white;
+  margin: 12px 15px;
+  font-size: 40px;
+}
+.subheading {
+  color: blue;
+  font-size: 20px;
+  text-align: center;
+  margin-top: 200px;
+}
+.otherheading {
+  text-align: center;
+  margin-top: 10px;
+}
+.images {
+  /* display: inline-block;vertical-align: top; */
+  width: max-content;
+  margin: auto;
+}
+
+.book {
+  transition: 0.7s;
+}
+.left-sideimg {
+  background-image: url("./images/project-1.avif");
+  background-size: cover;
+
+  /* margin: 100px; */
+  height: 400px;
+  /* border: 10px solid; */
+  width: 550px;
+  /* border: 2px solid; */
+  display: inline-block;
+}
+.left-sideimg .book {
+  background-color: rgba(0, 0, 255, 0.493);
+  height: 400px;
+  width: 550px;
+  opacity: 0;
+  color: white;
+}
+.left-sideimg:hover .book {
+  opacity: 1;
+  /* padding-top:100px; */
+}
+.left-sideimgdiv {
+  margin: auto;
+  width: max-content;
+}
+.SuccessStory {
+  height: 250px;
+  width: 350px;
+  display: inline-block;
+  margin-top: 30px;
+  margin-left: 45px;
+  background-color: white;
+}
+.SuccessStoryfather {
+  width: max-content;
+  margin: auto;
+}
+.SuccessStory p {
+  margin-top: 40px;
+  text-align: justify;
+  padding: 0px 20px;
+  color: grey;
+}
+.SuccessStory img {
+  border-radius: 50%;
+  object-fit: cover;
+  height: 100px;
+  margin: 15px 20px;
+  width: 100px;
+}
+.blogparent {
+  margin-top: 70px;
+  margin-left: 150px;
+}
+.blog {
+  height: 700px;
+  display: inline-block;
+  width: 500px;
+  background-color: white;
+}
+.blog img {
+  height: 500px;
+  width: 500px;
+  object-fit: cover;
+}
+.Pricingbox1 li {
+  list-style: none;
+  text-align: center;
+  margin: auto;
+  margin-top: 40px;
+  /* border: 10px solid; */
+}
+.Pricingbox1 ul {
+  list-style: none;
+  width: 100%;
+}
+.Pricingbox1 button {
+  border-radius: 10px;
+  border: 3px solid rgba(128, 128, 128, 0.76);
+  color: white;
+  height: 50px;
+  width: 200px;
+  margin-top: 30px;
+  background-color: blue;
+  margin-left: 75px;
+}
+.Pricingbox1 {
+  display: inline-block;
+}
+.Pricingbox1 .one {
+  border-radius: 10px;
+  border: 3px solid rgba(128, 128, 128, 0.76);
+  color: blue;
+  height: 50px;
+  width: 200px;
+  /* color: blue; */
+  background-color: white;
+  margin-left: 75px;
+}
+.Pricingbox1 ul {
+  display: inline-block;
+}
+.Pricingbox1 .one:hover {
+  /* border-radius: 1%; */
+  /* border: 1px solid rgba(128, 128, 128, 0.76); */
+  /* color: blu; */
+  height: 50px;
+  width: 200px;
+  color: white;
+  background-color: rgba(0, 0, 255, 0.651);
+  transition: 0.6s;
+  margin-left: 75px;
+}
+.Pricingbox1 {
+  height: 700px;
+  /* border: 10px solid; */
+  display: inline-block;
+  margin-left: 30px;
+  margin-top: 30px;
+
+  vertical-align: top;
+  width: 355px;
+  border-radius: 3%;
+  background-color: white;
+}
+.Pricingboxparent {
+  width: max-content;
+  /* border: 10px solid; */
+  margin: auto;
+}
+.Pricingbox1 h3 {
+  margin-top: 60px;
+}
+
+.Pricingbox1,
+h1 {
+  margin-top: 30px;
+}
+.Pricingbox1,
+h5 {
+  margin-top: 20px;
+}
+.Pricingbox1,
+button {
+  margin-top: 10px;
+}
+.Contactme {
+  margin-top: 100px;
+  height: 600px;
+  display: inline-block;
+  vertical-align: top;
+  width: 100%;
+  /* border: 10px solid; */
+  background-color: white;
+}
+.Contactme img {
+  height: 100%;
+  width: 100%;
+  /* display: inline-block; */
+  object-fit: cover;
+  background-color: white;
+}
+.data {
+  width: 830px;
+  /* margin-left: 10px; */
+  display: inline-block;
+  /* border: 10px solid red; */
+  vertical-align: top;
+}
+.input {
+  border: 2px solid rgba(128, 128, 128, 0.452);
+  height: 30px;
+  width: 45%;
+  padding: 10px 10px;
+  /* display: block; */
+  /* border: 10px solid; */
+  margin-top: 20px;
+  margin-left: 20px;
+}
+#paragraph {
+  padding: 10px 10px;
+  margin-top: 20px;
+  margin-left: 20px;
+  border: 2px solid rgba(128, 128, 128, 0.452);
+  height: 110px;
+  width: 100%;
+}
+.inputs {
+  /* border: 10px solid; */
+  display: block;
+}
+.belowcontactme {
+  background-color: rgba(0, 0, 255, 0.74);
+  width: 100%;
+  height: 200px;
+}
+.belowcontactme h2 {
+  padding-top: 50px;
+  color: white;
+  margin-left: 100px;
+}
+.belowcontactme h3 {
+  color: white;
+  display: inline-block;
+  /* padding-top: 50px? */
+  margin-left: 100px;
+}
+.belowcontactme button {
+  margin-left: 450px;
+  font-weight: 800;
+  border: 1px solid white;
+  border-radius: 5px;
+  color: white;
+  font-size: 20px;
+  height: 50px;
+  transition: 0.7s;
+  width: 350px;
+  background-color: blue;
+  display: inline-block;
+}
+.belowcontactme button:hover {
+  background-color: white;
+  color: black;
+}
+.clickme {
+  color: white;
+  background-color: blue;
+  border-radius: 6px;
+  padding: 10px 20px;
+  margin-left: 50px;
+  border: hidden;
+}
+.data ul {
+  display: inline-block;
+  font-weight: bold;
+  margin-left: 60px;
+}
+.data li {
+  color: blue;
+  margin-top: 10px;
+  display: inline-block;
+  font-weight: bold;
+  margin-left: 30px;
+}
+
+.data li:hover {
+  color: black;
+}
+.icons i {
+  color: white;
+  font-size: 20px;
+  color: white;
+}
+.footercontent h2 {
+  margin-left: 70px;
+  padding-top: 100px;
+}
+.footercontent p {
+  margin-left: 70px;
+  padding-top: 50px;
+  /* text-align: justify; */
+}
+.Aboutservices {
+  font-size: 20px;
+  display: inline-block;
+  padding-top: 80px;
+  /* padding-bottom: 50px; */
+  margin-left: 90px;
+  vertical-align: top;
+}
+.Aboutservices p {
+  font-size: 16px;
+  /* display: inline-block; */
+  padding-top: 20px;
+  /* margin-left: 50px; */
+  /* vertical-align: top; */
+}
+.Aboutservices:hover p {
+  color: rgba(0, 0, 255, 0.726);
+  cursor: pointer;
+}
+.icons {
+  margin-left: 70px;
+  margin-top: 50px;
+}
+.footerleftside {
+  margin-left: 20px;
+  display: inline-block;
+  /* border: 10px solid; */
+}
+.icon {
+  width: 40px;
+  height: 40px;
+  padding-top: 10px;
+  background-color: blue;
+  display: inline-block;
+  border-radius: 50%;
+  text-align: center;
+}
+.Question {
+  display: inline-block;
+  margin-top: 100px;
+  margin-left: 150px;
+  vertical-align: top;
+}
+.Question p {
+  /* display: inline-block; */
+  margin-top: 30px;
+  /* margin-left: 30px; */
+  /* vertical-align: top; */
+}
+/* .path:hover{
+    width: 100px;
+    height: 50px;
+    color: white;
+    background-color: red;
+} *
+
+/* h1{
+    opacity: 0;
+}
+
+.path:hover h1{
+    opacity: 1;
+} */
+
+/* .parent{
+  width: 200px;
+  height: 200px;
+  border: 2px solid;
+  background-image: url('images/image_1.avif');
+  background-size: cover;
+}
+
+.parent:hover .child{
+  opacity: 1;
+}
+.child{
+  width: 200px;
+  height: 200px;
+  background-color: rgba(0, 0, 255, 0.534);
+  opacity: 0;
+  transition: 0.3s;
+} */
+.list {
+  /* display: block; */
+  list-style: lower-roman;
+}
+.services-list:hover {
+  color: blue;
+}
